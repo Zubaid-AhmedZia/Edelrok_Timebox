@@ -1,0 +1,1 @@
+export const MAX_TOP_PRIORITIES = Number(process.env.MAX_TOP_PRIORITIES ?? 3);
